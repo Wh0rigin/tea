@@ -1,5 +1,7 @@
 # Token 消耗优化与改进点记录
 
+后续改动请参考 [SWE-bench Verified 消融计划与收益验收表](../benchmarks/verified-ablation/README.zh-CN.md)。表内未跑的配置不计为成绩。
+
 ## DeepSWE 诊断实验：缩短输入会增加预填充吗？
 
 在 mnamer 的相邻两轮中，TEA 将输入从 8,139 降到 4,205 token，未命中输入却从 91 增至 4,013 token。两道题均未通过，无法据此判断成功任务的成本。[查看任务失败原因、前缀变化和验证状态后置对照](../benchmarks/reports/deepswe-qwen-cache/README.zh-CN.md)。
