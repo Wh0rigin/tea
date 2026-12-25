@@ -1,0 +1,9 @@
+series,task,arm,requests,input,cache,uncached,output,status,tools,compactions,patch_bytes,reward,f2p,f2p_total,p2p,p2p_total
+pilot,helm,tea,24,102430,77760,24670,778,failed,24,0,0,0,0,5,2,2
+pilot,helm,pi,12,103747,90272,13475,4545,failed,11,0,0,0,0,5,2,2
+pilot,mnamer,pi,5,20703,15152,5551,4147,completed,4,0,14718,0,0,51,319,319
+pilot,mnamer,tea,18,112563,67344,45219,4906,completed,16,1,14148,0,0,51,319,319
+tail,helm,baseline,6,17563,12304,5259,203,completed,5,0,0,0,0,5,2,2
+tail,helm,v1,6,17563,12304,5259,203,completed,5,0,0,0,0,5,2,2
+tail,mnamer,v1,6,30125,13888,16237,4453,incomplete,5,0,0,0,0,51,319,319
+tail,mnamer,baseline,11,59207,20320,38887,8243,cancelled,7,2,13955,0,0,51,319,319
